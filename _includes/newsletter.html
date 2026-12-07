@@ -3,12 +3,12 @@
     <h2 class="h-sub" id="nl-title-{{ include.id }}">Get updates from SOFI</h2>
     <p>News and stories from our programs in Nigeria.</p>
     <form class="inline-form" action="{{ site.form_action }}" method="POST">
-      <input type="hidden" name="_subject" value="New newsletter sign-up from sofinc.org">
-      <input type="hidden" name="_next" value="{{ site.url }}/thank-you?f=newsletter">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="form" value="Newsletter sign-up">
-      <div class="hp" aria-hidden="true"><label for="nl-hp-{{ include.id }}">Leave this empty</label><input id="nl-hp-{{ include.id }}" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="access_key" value="{{ site.web3forms_key }}">
+      <input type="hidden" name="subject" value="New newsletter sign-up from sofinc.org">
+      <input type="hidden" name="from_name" value="sofinc.org">
+      <input type="hidden" name="redirect" value="{{ site.url }}/thank-you?f=newsletter">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="field">
         <label for="nl-name-{{ include.id }}">Name</label>
         <input id="nl-name-{{ include.id }}" type="text" name="name" autocomplete="name" required>

@@ -30,8 +30,8 @@ Blur children's faces before you add a photo.
 
 ## Forms
 
-The newsletter and contact forms use FormSubmit (formsubmit.co). Each message is
-emailed to ask@sofinc.org.
+The newsletter and contact forms use Web3Forms (web3forms.com). Each message is
+emailed to ask@sofinc.org. The access key is `web3forms_key` in `_config.yml`.
 
 ## Preview on your computer
 

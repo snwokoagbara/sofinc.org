@@ -10,7 +10,9 @@ financials: https://docs.google.com/spreadsheets/d/1PuwyuIEbUY-HrKO67aTwyBxtByIp
 email: ask@sofinc.org
 phone: 203.275.9737
 phone_link: "+12032759737"
-form_action: https://formsubmit.co/ask@sofinc.org
+form_action: https://api.web3forms.com/submit
+# Web3Forms access key. It is not secret; it only lets the forms email ask@sofinc.org.
+web3forms_key: PENDING
 facebook: https://www.facebook.com/profile.php?id=61596831862937
 instagram: https://www.instagram.com/thesofinc/
 linkedin: https://www.linkedin.com/company/the-special-ones-foundation-inc-sofi/
