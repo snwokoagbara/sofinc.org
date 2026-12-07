@@ -48,7 +48,7 @@ p { margin: 0 0 16px; }
 .container { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 .narrow { max-width: 760px; }
 .center { text-align: center; }
-.section { padding: 80px 0; }
+.section { padding: 64px 0; }
 .lead { font-size: 18px; }
 .eyebrow {
   font-size: 13px; font-weight: 700; letter-spacing: .08em;
@@ -99,8 +99,8 @@ p { margin: 0 0 16px; }
 .hero p { font-size: 18px; margin-bottom: 28px; }
 
 /* Split: text + image */
-.split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-.split img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.split img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
 
 /* Cards */
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 40px; text-align: left; }
@@ -135,6 +135,18 @@ p { margin: 0 0 16px; }
 .band { background: var(--teal); color: #fff; }
 .band h2 { color: #fff; }
 .band p { font-size: 18px; margin-bottom: 28px; }
+
+/* Numbers row under the home hero */
+.stats { background: var(--ink); color: #fff; padding: 32px 0; }
+.stats-list { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.stats-list li { display: grid; gap: 4px; }
+.stat-num { font-size: 36px; font-weight: 700; line-height: 1.1; }
+
+/* What a gift buys */
+.tiers { list-style: none; padding: 0; margin: 0 auto 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: left; }
+.tiers li { display: grid; gap: 4px; padding: 16px; border-radius: 12px; border: 1px solid #d4d4d4; background: #fff; color: var(--text); }
+.tier-amt { font-size: 28px; font-weight: 700; color: var(--teal); }
+.band .tiers li { border-color: transparent; }
 
 /* Social icons */
 .social { list-style: none; display: flex; gap: 12px; padding: 0; margin: 0; }
@@ -209,6 +221,8 @@ input, textarea { border-color: #767d84; }
   .split, .row, .contact-grid, .options { grid-template-columns: 1fr; gap: 28px; }
   .row:nth-child(even) .row-media { order: 0; }
   .cards, .team { grid-template-columns: 1fr; }
+  .tiers { grid-template-columns: 1fr 1fr; }
+  .stats-list { grid-template-columns: 1fr; gap: 16px; }
   .card img { aspect-ratio: 4 / 3; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-logo, .social-footer { grid-column: 1 / -1; }

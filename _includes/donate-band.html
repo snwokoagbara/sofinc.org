@@ -1,7 +1,8 @@
 <section class="section band">
   <div class="container narrow center">
-    <h2>We are raising $50,000</h2>
+    <h2>We are raising {{ site.goal }} in 2027</h2>
     <p>{{ include.text }}</p>
+    {% include gift-tiers.html %}
     <a class="btn btn-white" href="{{ site.gofundme }}">Donate</a>
   </div>
 </section>
