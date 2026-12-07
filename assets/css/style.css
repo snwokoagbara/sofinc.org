@@ -91,7 +91,8 @@ p { margin: 0 0 16px; }
   min-height: 520px; padding: 96px 24px; color: #fff;
   background: #1d2023 center / cover no-repeat;
 }
-.hero::before { content: ""; position: absolute; inset: 0; background: rgba(6, 38, 36, .58); }
+.hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .6)); }
+.hero h1, .hero p { text-shadow: 0 1px 12px rgba(0, 0, 0, .5); }
 .hero.no-tint::before { background: rgba(6, 38, 36, .15); }
 .hero.plain { min-height: 0; padding: 72px 24px; background: var(--teal-dark); }
 .hero.plain::before { display: none; }
