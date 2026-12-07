@@ -44,19 +44,19 @@ description: The Special Ones Foundation (SOFI) is a nonprofit for children with
     <p class="lead">Medicine, strategy and on-the-ground program delivery: the team behind SOFI.</p>
     <div class="team">
       <div>
-        <a href="https://www.linkedin.com/in/chidi-martins-56a194171/"><img src="/assets/img/team-chidi.jpg" alt="Dr. Chidi Martins" width="220" height="220" loading="lazy"></a>
+        <a href="https://www.linkedin.com/in/chidi-martins-56a194171/"><img src="/assets/img/team-chidi.jpg" alt="Dr. Chidi Martins on LinkedIn" width="220" height="220" loading="lazy"></a>
         <h3>Dr. Chidi Martins <a class="in" href="https://www.linkedin.com/in/chidi-martins-56a194171/" aria-label="Chidi Martins on LinkedIn">in</a></h3>
         <p class="role">Co-founder &amp; Director</p>
         <p class="bio">Chidi is a medical doctor (MD, Howard University). He brings a medical view to SOFI's special education work: how to see a child's learning needs early, and when a child needs a specialist.</p>
       </div>
       <div>
-        <a href="https://www.linkedin.com/in/csnwokoagbara/"><img src="/assets/img/team-chris.jpg" alt="Chris Nwokoagbara" width="220" height="220" loading="lazy"></a>
+        <a href="https://www.linkedin.com/in/csnwokoagbara/"><img src="/assets/img/team-chris.jpg" alt="Chris Nwokoagbara on LinkedIn" width="220" height="220" loading="lazy"></a>
         <h3>Chris Nwokoagbara <a class="in" href="https://www.linkedin.com/in/csnwokoagbara/" aria-label="Chris Nwokoagbara on LinkedIn">in</a></h3>
         <p class="role">Co-founder &amp; Director</p>
         <p class="bio">Chris co-founded SOFI in 2021 and leads operations and strategy. He is a management consultant (Manager, Deloitte), founded the Nigerian startup FIVESIX Media, and since 2019 has served on the board of the Roberts Charity Foundation, an education nonprofit.</p>
       </div>
       <div>
-        <a href="https://www.linkedin.com/in/owa-zuriel-24b48a74/"><img src="/assets/img/team-zuriel.jpg" alt="Zuriel Owa" width="220" height="220" loading="lazy"></a>
+        <a href="https://www.linkedin.com/in/owa-zuriel-24b48a74/"><img src="/assets/img/team-zuriel.jpg" alt="Zuriel Owa on LinkedIn" width="220" height="220" loading="lazy"></a>
         <h3>Zuriel Owa <a class="in" href="https://www.linkedin.com/in/owa-zuriel-24b48a74/" aria-label="Zuriel Owa on LinkedIn">in</a></h3>
         <p class="role">Programs Director, Nigeria</p>
         <p class="bio">Zuriel runs SOFI's programs on the ground in Nigeria, including the Braille book donation in the FCT, and leads our grant work. He has led disability-inclusion projects with the Girl Child Values Support Initiative and the Disability Rights Advocacy Center.</p>
@@ -65,22 +65,29 @@ description: The Special Ones Foundation (SOFI) is a nonprofit for children with
   </div>
 </section>
 
-<section class="section" id="contact" style="background:#f6f7f8">
+<section class="section" id="contact" style="background:#f6f7f8" aria-labelledby="contact-title">
   <div class="container">
-    <h2>Contact us</h2>
-    <p class="lead">Questions about our programs, donations or anything else? Send us a message.</p>
+    <h2 id="contact-title">Contact us</h2>
+    <p class="lead">Questions about our programs, donations or anything else? Send us a message. All fields are required.</p>
     <div class="contact-grid">
       <form class="stack-form" action="{{ site.form_action }}" method="POST">
         <input type="hidden" name="_subject" value="New message from sofinc.org">
         <input type="hidden" name="_next" value="{{ site.url }}/thank-you?f=contact">
         <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="sr-only" for="c-name">Name</label>
-        <input id="c-name" type="text" name="name" placeholder="Name" autocomplete="name" required>
-        <label class="sr-only" for="c-email">Email</label>
-        <input id="c-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
-        <label class="sr-only" for="c-msg">Message</label>
-        <textarea id="c-msg" name="message" placeholder="Message" required></textarea>
+        <input type="hidden" name="_captcha" value="false">
+        <div class="hp" aria-hidden="true"><label for="c-hp">Leave this empty</label><input id="c-hp" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+        <div class="field">
+          <label for="c-name">Name</label>
+          <input id="c-name" type="text" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input id="c-email" type="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" name="message" required></textarea>
+        </div>
         <button class="btn btn-solid" type="submit">Submit</button>
       </form>
       <ul class="contact-list">

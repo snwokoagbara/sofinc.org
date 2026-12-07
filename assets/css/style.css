@@ -1,8 +1,9 @@
 /* SOFI site styles. Type rules: page title 44 bold, section heading 32 bold,
    card title 20 bold, eyebrow 13 bold caps teal, body 17, team role 13 bold caps grey. */
 :root {
-  --teal: #009480;
-  --teal-dark: #007a69;
+  --teal: #00786a; /* darker than the logo teal so text and buttons meet 4.5:1 contrast */
+  --teal-dark: #005f54;
+  --focus: #1d4ed8;
   --ink: #1d2023;
   --text: #333;
   --muted: #6b7178;
@@ -15,6 +16,12 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+.band :focus-visible, .hero :focus-visible { outline-color: #fff; }
 body {
   margin: 0;
   font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -35,7 +42,7 @@ p { margin: 0 0 16px; }
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
-.skip { position: absolute; left: -999px; top: 8px; z-index: 200; background: #fff; padding: 8px 12px; }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 200; background: #fff; color: var(--ink); padding: 12px 16px; font-weight: 700; border: 3px solid var(--focus); }
 .skip:focus { left: 8px; }
 
 .container { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
@@ -110,7 +117,7 @@ p { margin: 0 0 16px; }
 /* Gallery (masonry) */
 .masonry { columns: 3 280px; column-gap: 16px; margin-top: 40px; }
 .masonry button { all: unset; display: block; margin: 0 0 16px; cursor: zoom-in; break-inside: avoid; }
-.masonry button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.masonry button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .masonry img { width: 100%; }
 .lightbox { border: 0; padding: 0; background: transparent; max-width: 92vw; max-height: 92vh; }
 .lightbox::backdrop { background: rgba(0, 0, 0, .88); }
@@ -145,9 +152,11 @@ input, textarea {
   font: inherit; font-size: 16px; width: 100%; padding: 12px 14px;
   border: 1px solid #c9ced3; border-radius: 6px; background: #fff; color: var(--ink);
 }
-input:focus, textarea:focus { outline: 2px solid var(--teal); outline-offset: 1px; border-color: var(--teal); }
-.inline-form { display: flex; gap: 12px; margin-top: 24px; }
-.inline-form input { flex: 1; }
+input:focus-visible, textarea:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; border-color: var(--focus); }
+input, textarea { border-color: #767d84; }
+.inline-form { display: flex; gap: 12px; margin-top: 24px; align-items: flex-end; text-align: left; }
+.inline-form .field { flex: 1; }
+.field label { display: block; font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
 .stack-form { display: grid; gap: 12px; }
 .stack-form textarea { min-height: 140px; resize: vertical; }
 .stack-form .btn { justify-self: start; }
@@ -211,7 +220,7 @@ input:focus, textarea:focus { outline: 2px solid var(--teal); outline-offset: 1p
   .section { padding: 56px 0; }
   .hero { min-height: 440px; padding: 72px 20px; }
   .hero-tall { min-height: 520px; }
-  .inline-form { flex-direction: column; }
+  .inline-form { flex-direction: column; align-items: stretch; }
   .strip { grid-template-columns: 1fr; }
   .masonry { columns: 2 140px; column-gap: 10px; }
   .masonry button { margin-bottom: 10px; }
