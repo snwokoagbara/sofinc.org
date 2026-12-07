@@ -12,7 +12,7 @@ phone: 203.275.9737
 phone_link: "+12032759737"
 form_action: https://api.web3forms.com/submit
 # Web3Forms access key. It is not secret; it only lets the forms email ask@sofinc.org.
-web3forms_key: PENDING
+web3forms_key: c1d6b726-727c-4bc6-9a94-c3ba8bbcbe17
 facebook: https://www.facebook.com/profile.php?id=61596831862937
 instagram: https://www.instagram.com/thesofinc/
 linkedin: https://www.linkedin.com/company/the-special-ones-foundation-inc-sofi/
