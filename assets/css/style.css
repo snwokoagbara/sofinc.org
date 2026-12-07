@@ -180,8 +180,8 @@ input, textarea { border-color: #767d84; }
 .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 40px; text-align: center; }
 .team img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; margin: 0 auto 20px; }
 .team h3 { margin-bottom: 4px; }
-.team h3 a.in { color: var(--teal); text-decoration: none; margin-left: 4px; }
-.team h3 a.in:hover { text-decoration: underline; }
+.team h3 a.in { display: inline-flex; vertical-align: -3px; margin-left: 6px; border-radius: 4px; }
+.team h3 a.in:hover svg rect { fill: #004182; }
 .role { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
 .team p.bio { font-size: 15px; }
 
