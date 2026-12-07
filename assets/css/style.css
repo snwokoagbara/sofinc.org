@@ -257,3 +257,9 @@ input, textarea { border-color: #767d84; }
   .masonry button { margin-bottom: 10px; }
 }
 .muted-sm { font-size: 15px; color: var(--muted); }
+
+/* Story callout on the home page */
+.story-card { margin: 0; padding: 32px 36px; border-left: 6px solid var(--teal); background: #f2f8f7; border-radius: 0 12px 12px 0; }
+.story-card blockquote { margin: 0; }
+.story-card blockquote p { font-size: 24px; line-height: 1.4; color: var(--ink); font-weight: 600; margin: 0; }
+@media (max-width: 600px) { .story-card { padding: 24px; } .story-card blockquote p { font-size: 20px; } }
