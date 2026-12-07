@@ -1,0 +1,17 @@
+---
+layout: default
+title: Thank you
+description: Thank you for contacting the Special Ones Foundation.
+---
+<section class="section">
+  <div class="container narrow center">
+    <h1>Thank you</h1>
+    <p class="lead" id="thanks-msg">We got your message and will reply soon.</p>
+    <a class="btn btn-solid" href="/">Back to home</a>
+  </div>
+</section>
+<script>
+  if (location.search.indexOf('f=newsletter') > -1) {
+    document.getElementById('thanks-msg').textContent = 'You are on the list. We will send you news from our programs in Nigeria.';
+  }
+</script>

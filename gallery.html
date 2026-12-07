@@ -1,0 +1,40 @@
+---
+layout: default
+title: Gallery
+hero: hero-gallery.jpg
+description: Photos from SOFI's December 2026 Braille textbook handover at a public school for the blind in Abuja.
+# To add a photo: put the file in assets/img and add one line below.
+photos:
+  - { src: about-1.jpg, alt: "Hands reading a Braille textbook", w: 1067, h: 1600 }
+  - { src: prog-outreach.jpg, alt: "SOFI team members with school staff and community members outside the school", w: 1600, h: 1200 }
+  - { src: ow-2.jpg, alt: "A student's hands on a Braille textbook", w: 1067, h: 1600 }
+  - { src: ow-1.jpg, alt: "Three SOFI team members in SOFI T-shirts outside the school", w: 1600, h: 1066 }
+  - { src: gal-hands.jpg, alt: "A student's hand on a Braille page", w: 1067, h: 1600 }
+  - { src: card-special-ed.jpg, alt: "A SOFI team member speaks to a class", w: 1067, h: 1600 }
+  - { src: ow-9.jpg, alt: "A SOFI team member holds up a Braille textbook", w: 1067, h: 1600 }
+  - { src: ow-5.jpg, alt: "Two SOFI team members shake hands outside the school", w: 1067, h: 1600 }
+  - { src: gal-presenter.jpg, alt: "A SOFI team member speaks to students in a classroom", w: 1067, h: 1600 }
+  - { src: prog-special-ed.jpg, alt: "Two students read Braille at a desk; faces blurred", w: 1600, h: 1200 }
+  - { src: prog-teachers.jpg, alt: "A SOFI team member and a teacher look through a Braille textbook", w: 1600, h: 1200 }
+  - { src: ow-6.jpg, alt: "Students and staff hold up the new Braille textbooks; children's faces blurred", w: 1600, h: 1066 }
+  - { src: ow-3.jpg, alt: "Students at a desk in a classroom; faces blurred", w: 1067, h: 1600 }
+  - { src: ow-4.jpg, alt: "Two students reading at a desk; faces blurred", w: 1067, h: 1600 }
+---
+<section class="hero" style="background-image:url('/assets/img/hero-gallery.jpg')">
+  <div>
+    <h1>Gallery</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="center">
+      <h2>From our December 2026 visit</h2>
+      <p class="lead">Braille textbook handover at a public school for the blind in Abuja. We blur children's faces to protect their privacy.</p>
+    </div>
+    <div class="masonry">
+      {% for p in page.photos %}<button type="button" aria-label="View larger: {{ p.alt }}"><img src="/assets/img/{{ p.src }}" alt="{{ p.alt }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy"></button>
+      {% endfor %}
+    </div>
+  </div>
+</section>

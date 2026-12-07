@@ -1,0 +1,21 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <a class="footer-logo" href="/" aria-label="SOFI home"><img src="/assets/logo.png" alt="SOFI" width="163" height="89" loading="lazy"></a>
+    <div>
+      <h2>About Us</h2>
+      <a href="/about-us">Our Mission</a>
+    </div>
+    <div>
+      <h2>Resources</h2>
+      <a href="/our-work">Current Projects</a>
+      <a href="{{ site.financials }}">Financials</a>
+    </div>
+    <div>
+      <h2>Contact Us</h2>
+      <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+    {% include social.html class="social-footer" %}
+  </div>
+  <p class="container copyright">&copy; Special Ones Foundation, Inc. {{ site.time | date: "%Y" }}</p>
+</footer>

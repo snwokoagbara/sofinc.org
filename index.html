@@ -1,0 +1,60 @@
+---
+layout: default
+title: Home
+hero: hero-home.jpg
+---
+<section class="hero hero-tall" style="background-image:url('/assets/img/hero-home.jpg')">
+  <div>
+    <h1>Inclusive education for every child</h1>
+    <p>We help Nigerian public schools give children with disabilities the books, teachers and learning plans they need.</p>
+    <a class="btn btn-solid" href="{{ site.gofundme }}">Donate</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Our latest project</p>
+      <h2>Braille textbooks for students who had none</h2>
+      <p class="lead">On 3 December 2026, we gave Braille textbooks in five basic subjects to JS1 and JS2 students at a public school for the blind in the FCT. Before this, the students had no textbooks of their own.</p>
+      <a class="btn btn-solid" href="/our-work">See our work</a>
+    </div>
+    <img src="/assets/img/home-latest.jpg" alt="A SOFI team member holds up a Braille Mathematics textbook in a classroom" width="1067" height="1600" loading="lazy">
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container center">
+    <h2>What we do</h2>
+    <p class="lead">Three programs that help children with disabilities learn in Nigerian public schools.</p>
+    <div class="cards">
+      <article class="card">
+        <img src="/assets/img/card-materials.jpg" alt="A student's hands reading a Braille textbook" width="1067" height="1600" loading="lazy">
+        <h3>Learning materials</h3>
+        <p>We put Braille and other accessible textbooks into the hands of students who need them.</p>
+      </article>
+      <article class="card">
+        <img src="/assets/img/card-special-ed.jpg" alt="A SOFI team member speaks to a class" width="1067" height="1600" loading="lazy">
+        <h3>Special education</h3>
+        <p>We help public schools assess students and write an individual education plan (IEP) for each child.</p>
+      </article>
+      <article class="card">
+        <img src="/assets/img/card-teachers.jpg" alt="SOFI team members and a teacher speak to students in a classroom" width="889" height="1333" loading="lazy">
+        <h3>Teacher development</h3>
+        <p>We train classroom teachers to adapt lessons to each child's needs, and we support parents.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+{% include donate-band.html text="Your gift pays for accessible textbooks and teacher training for children with disabilities in Nigerian public schools." %}
+
+<section class="section follow">
+  <div class="container narrow center">
+    <h3>Follow our work</h3>
+    <p class="lead">See our programs on social media, or reach us by email or phone.</p>
+    {% include social.html contact=true %}
+  </div>
+</section>
+
+{% include newsletter.html id="home" %}

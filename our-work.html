@@ -1,0 +1,79 @@
+---
+layout: default
+title: Our Work
+hero: hero-our-work.jpg
+description: SOFI works with Nigerian public schools on learning materials, special education and teacher development for children with disabilities.
+photos:
+  - { src: ow-1.jpg, alt: "Three SOFI team members in SOFI T-shirts outside the school", w: 1600, h: 1066 }
+  - { src: ow-2.jpg, alt: "A student's hands on a Braille textbook", w: 1067, h: 1600 }
+  - { src: ow-3.jpg, alt: "Students at a desk in a classroom; faces blurred", w: 1067, h: 1600 }
+  - { src: ow-4.jpg, alt: "Two students reading at a desk; faces blurred", w: 1067, h: 1600 }
+  - { src: ow-5.jpg, alt: "Two SOFI team members shake hands outside the school", w: 1067, h: 1600 }
+  - { src: ow-6.jpg, alt: "Students and staff hold up the new Braille textbooks; children's faces blurred", w: 1600, h: 1066 }
+  - { src: ow-7.jpg, alt: "A student's hand on a Braille page", w: 1067, h: 1600 }
+  - { src: ow-8.jpg, alt: "A SOFI team member speaks to the class", w: 1067, h: 1600 }
+  - { src: ow-9.jpg, alt: "A SOFI team member holds up a Braille textbook", w: 1067, h: 1600 }
+---
+<section class="hero no-tint" style="background-image:url('/assets/img/hero-our-work.jpg')">
+  <div>
+    <h1>Inclusive education for all</h1>
+    <p>Many children with disabilities in Nigeria go to school without the books, teachers or support they need to learn. The Special Ones Foundation (SOFI) works with public schools to close that gap.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="center">
+      <h2>Our programs</h2>
+      <p class="lead">Four ways we help children with disabilities learn in Nigerian public schools.</p>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <div class="row-media"><img src="/assets/img/prog-materials.jpg" alt="Students, staff and SOFI team members hold up the new Braille textbooks; children's faces blurred" width="1600" height="1200" loading="lazy"></div>
+        <div>
+          <h3>Learning materials</h3>
+          <p>In December 2026 we gave Braille textbooks in five basic subjects (English, Mathematics, Civic Education, Basic Science and Technology) to JS1 and JS2 students at a public school for the blind in Abuja. Before this, the students had no textbooks of their own. In 2027 we will add more classes and more subjects.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="row-media"><img src="/assets/img/prog-special-ed.jpg" alt="Two students read Braille at a desk; faces blurred" width="1600" height="1200" loading="lazy"></div>
+        <div>
+          <h3>Special education</h3>
+          <p>We partner with public primary schools to find students who need extra support. Qualified professionals assess them. Special education teachers then write and run an individual education plan (IEP) with each family. We will start with one pilot school in the FCT.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="row-media"><img src="/assets/img/prog-teachers.jpg" alt="A SOFI team member and a teacher look through a Braille textbook" width="1600" height="1200" loading="lazy"></div>
+        <div>
+          <h3>Teacher development</h3>
+          <p>We train classroom teachers to adapt lessons to each child's needs, and we support parents.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="row-media"><img src="/assets/img/prog-outreach.jpg" alt="SOFI team members with school staff and community members outside the school" width="1600" height="1200" loading="lazy"></div>
+        <div>
+          <h3>Holiday outreach</h3>
+          <p>Some years we run holiday outreach, such as meal drives for children in underserved communities. In 2025 our holiday program fed more than 30 children. We plan these programs one at a time; they are not a yearly program.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="center">
+      <h2>From our December 2026 visit</h2>
+      <p class="lead">Braille textbook handover at a public school for the blind in Abuja. We blur children's faces to protect their privacy.</p>
+    </div>
+    <div class="masonry">
+      {% for p in page.photos %}<button type="button" aria-label="View larger: {{ p.alt }}"><img src="/assets/img/{{ p.src }}" alt="{{ p.alt }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy"></button>
+      {% endfor %}
+    </div>
+    <p class="center" style="margin-top:24px"><a href="/gallery">See all photos</a></p>
+  </div>
+</section>
+
+{% include donate-band.html text="Your gift pays for Braille textbooks and the special education pilot. SOFI is a 501(c)(3) nonprofit (EIN 85-3495805). Gifts are tax-deductible as allowed by law." %}
+
+{% include newsletter.html id="work" %}

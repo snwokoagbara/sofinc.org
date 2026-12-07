@@ -1,0 +1,92 @@
+---
+layout: default
+title: About Us
+hero: hero-about.jpg
+description: The Special Ones Foundation (SOFI) is a nonprofit for children with developmental disabilities and learning differences, started in 2021 in Stamford, Connecticut, working in Nigeria.
+---
+<section class="hero" style="background-image:url('/assets/img/hero-about.jpg')">
+  <div>
+    <h1>About Us</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2>Special Ones Foundation, Inc.</h2>
+    <p>Inclusive education for every child.</p>
+    <p>Everyone deserves a chance. The Special Ones Foundation (SOFI) is a nonprofit for children with developmental disabilities and learning differences. We started in 2021 in Stamford, Connecticut, and we work in Nigeria.</p>
+    <p>We focus on education: accessible learning materials such as Braille textbooks, special education support in public schools, and teacher development. We work with schools, families, government and disability groups so that every child can learn in a classroom that fits them.</p>
+  </div>
+</section>
+
+<div class="strip">
+  <img src="/assets/img/about-1.jpg" alt="Hands reading a Braille textbook" width="1067" height="1600" loading="lazy">
+  <img src="/assets/img/about-2.jpg" alt="A SOFI team member speaks to a class" width="1067" height="1600" loading="lazy">
+</div>
+
+<section class="section">
+  <div class="container narrow">
+    <h2>Who we serve</h2>
+    <p>We serve children with developmental disabilities and learning differences in Nigerian public schools, whatever their family's income.</p>
+    <h3 style="margin-top:28px">You do not need a diagnosis</h3>
+    <p>A child does not need a diagnosis to get our help. If a child struggles to learn, we work with the school and the family to find out what support the child needs.</p>
+  </div>
+</section>
+
+<div class="strip">
+  <img src="/assets/img/about-3.jpg" alt="A student's hand on a Braille page" width="1067" height="1600" loading="lazy">
+  <img src="/assets/img/about-4.jpg" alt="A SOFI team member holds up a Braille textbook" width="1067" height="1600" loading="lazy">
+</div>
+
+<section class="section">
+  <div class="container">
+    <h2>Who we are</h2>
+    <p class="lead">Medicine, strategy and on-the-ground program delivery: the team behind SOFI.</p>
+    <div class="team">
+      <div>
+        <a href="https://www.linkedin.com/in/chidi-martins-56a194171/"><img src="/assets/img/team-chidi.jpg" alt="Dr. Chidi Martins" width="220" height="220" loading="lazy"></a>
+        <h3>Dr. Chidi Martins <a class="in" href="https://www.linkedin.com/in/chidi-martins-56a194171/" aria-label="Chidi Martins on LinkedIn">in</a></h3>
+        <p class="role">Co-founder &amp; Director</p>
+        <p class="bio">Chidi is a medical doctor (MD, Howard University). He brings a medical view to SOFI's special education work: how to see a child's learning needs early, and when a child needs a specialist.</p>
+      </div>
+      <div>
+        <a href="https://www.linkedin.com/in/csnwokoagbara/"><img src="/assets/img/team-chris.jpg" alt="Chris Nwokoagbara" width="220" height="220" loading="lazy"></a>
+        <h3>Chris Nwokoagbara <a class="in" href="https://www.linkedin.com/in/csnwokoagbara/" aria-label="Chris Nwokoagbara on LinkedIn">in</a></h3>
+        <p class="role">Co-founder &amp; Director</p>
+        <p class="bio">Chris co-founded SOFI in 2021 and leads operations and strategy. He is a management consultant (Manager, Deloitte), founded the Nigerian startup FIVESIX Media, and since 2019 has served on the board of the Roberts Charity Foundation, an education nonprofit.</p>
+      </div>
+      <div>
+        <a href="https://www.linkedin.com/in/owa-zuriel-24b48a74/"><img src="/assets/img/team-zuriel.jpg" alt="Zuriel Owa" width="220" height="220" loading="lazy"></a>
+        <h3>Zuriel Owa <a class="in" href="https://www.linkedin.com/in/owa-zuriel-24b48a74/" aria-label="Zuriel Owa on LinkedIn">in</a></h3>
+        <p class="role">Programs Director, Nigeria</p>
+        <p class="bio">Zuriel runs SOFI's programs on the ground in Nigeria, including the Braille book donation in the FCT, and leads our grant work. He has led disability-inclusion projects with the Girl Child Values Support Initiative and the Disability Rights Advocacy Center.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" style="background:#f6f7f8">
+  <div class="container">
+    <h2>Contact us</h2>
+    <p class="lead">Questions about our programs, donations or anything else? Send us a message.</p>
+    <div class="contact-grid">
+      <form class="stack-form" action="{{ site.form_action }}" method="POST">
+        <input type="hidden" name="_subject" value="New message from sofinc.org">
+        <input type="hidden" name="_next" value="{{ site.url }}/thank-you?f=contact">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="sr-only" for="c-name">Name</label>
+        <input id="c-name" type="text" name="name" placeholder="Name" autocomplete="name" required>
+        <label class="sr-only" for="c-email">Email</label>
+        <input id="c-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
+        <label class="sr-only" for="c-msg">Message</label>
+        <textarea id="c-msg" name="message" placeholder="Message" required></textarea>
+        <button class="btn btn-solid" type="submit">Submit</button>
+      </form>
+      <ul class="contact-list">
+        <li><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></li>
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
