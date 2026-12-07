@@ -93,6 +93,8 @@ p { margin: 0 0 16px; }
 }
 .hero::before { content: ""; position: absolute; inset: 0; background: rgba(6, 38, 36, .58); }
 .hero.no-tint::before { background: rgba(6, 38, 36, .15); }
+.hero.plain { min-height: 0; padding: 72px 24px; background: var(--teal-dark); }
+.hero.plain::before { display: none; }
 .hero-tall { min-height: 620px; }
 .hero > div { position: relative; max-width: 760px; }
 .hero h1 { color: #fff; }
@@ -147,6 +149,21 @@ p { margin: 0 0 16px; }
 .tiers li { display: grid; gap: 4px; padding: 16px; border-radius: 12px; border: 1px solid #d4d4d4; background: #fff; color: var(--text); }
 .tier-amt { font-size: 28px; font-weight: 700; color: var(--teal); }
 .band .tiers li { border-color: transparent; }
+.band .band-note { font-size: 15px; margin: 24px 0 0; }
+.band .band-note a { color: #fff; }
+
+/* Where your money goes */
+.alloc { width: 100%; border-collapse: collapse; margin: 24px 0 8px; font-size: 16px; }
+.alloc th, .alloc td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.alloc th { font-size: 14px; color: var(--muted); font-weight: 700; }
+.alloc td.num, .alloc th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.alloc .bar { display: block; height: 10px; border-radius: 5px; background: var(--teal); margin-top: 6px; }
+.alloc .bar.run { background: #6b7280; }
+.alloc .bar.buf { background: #a4aab0; }
+.alloc tr.total td { font-weight: 700; border-bottom: 0; }
+.alloc .grp td { font-weight: 700; color: var(--ink); padding-top: 24px; }
+.monthly { border: 2px solid var(--teal); border-radius: 12px; padding: 24px 28px; margin-top: 32px; }
+.monthly h3 { margin-bottom: 8px; }
 
 /* Social icons */
 .social { list-style: none; display: flex; gap: 12px; padding: 0; margin: 0; }
@@ -198,8 +215,8 @@ input, textarea { border-color: #767d84; }
 .site-footer h2 { font-size: 16px; color: var(--footer-text); margin: 0 0 6px; }
 .site-footer a { display: block; color: var(--footer-text); text-decoration: none; margin-bottom: 4px; }
 .site-footer a:hover { color: var(--teal); }
-.site-footer .social-footer a { display: grid; margin: 0; background: #a4aab0; color: #fff; width: 36px; height: 36px; }
-.social-footer a:hover { background: var(--teal); color: #fff; }
+.site-footer .social-footer a { display: grid; margin: 0; background: var(--teal); color: #fff; width: 36px; height: 36px; }
+.site-footer .social-footer a:hover { background: var(--teal-dark); color: #fff; }
 .social-footer svg { width: 17px; height: 17px; }
 .copyright { border-top: 1px solid #cfd3d7; margin-top: 32px; padding-top: 20px; text-align: center; font-size: 15px; }
 
@@ -239,3 +256,4 @@ input, textarea { border-color: #767d84; }
   .masonry { columns: 2 140px; column-gap: 10px; }
   .masonry button { margin-bottom: 10px; }
 }
+.muted-sm { font-size: 15px; color: var(--muted); }

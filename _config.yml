@@ -25,7 +25,6 @@ nav:
   - { title: Gallery, url: /gallery }
   - { title: Support Us, url: /support-us }
   - { title: About Us, url: /about-us }
-  - { title: Contact, url: /about-us#contact }
 
 exclude:
   - README.md
