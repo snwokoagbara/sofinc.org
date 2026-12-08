@@ -1,0 +1,19 @@
+<div class="story-embed">
+  <blockquote class="instagram-media" data-instgrm-permalink="{{ include.url }}" data-instgrm-version="14" data-title="{{ include.title }}">
+    <a href="{{ include.url }}">{{ include.title }} (watch on Instagram)</a>
+  </blockquote>
+</div>
+{% unless ig_script_added %}{% assign ig_script_added = true %}
+<script async src="https://www.instagram.com/embed.js"></script>
+<script>
+  // Instagram swaps each quote for a video frame; give each frame the quote's title for screen readers.
+  document.addEventListener('DOMContentLoaded', function () {
+    var titles = [].map.call(document.querySelectorAll('blockquote.instagram-media'), function (b) { return b.getAttribute('data-title'); });
+    new MutationObserver(function () {
+      document.querySelectorAll('iframe.instagram-media').forEach(function (f, i) {
+        if (!f.title) { f.title = 'Instagram video: ' + (titles[i] || 'SOFI'); }
+      });
+    }).observe(document.body, { childList: true, subtree: true });
+  });
+</script>
+{% endunless %}

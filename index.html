@@ -16,11 +16,10 @@ hero: hero-home.jpg
 </section>
 
 <section class="stats" aria-label="SOFI in numbers">
-  <ul class="container stats-list stats-4">
-    <li><span class="stat-num">22</span><span>blind students in JS1 and JS2 now have Braille textbooks</span></li>
-    <li><span class="stat-num">5</span><span>subjects: English, Maths, Basic Science, Social Studies, Civic Education</span></li>
-    <li><span class="stat-num">30+</span><span>children at our 2025 Christmas breakfast</span></li>
-    <li><span class="stat-num">SS3</span><span>we will stay with these students until they finish school</span></li>
+  <ul class="container stats-list">
+    <li><span class="stat-num">50+</span><span>children reached since December 2025</span></li>
+    <li><span class="stat-num">5</span><span>school subjects now in Braille for 22 blind students</span></li>
+    <li><span class="stat-num">$16</span><span>covers one student's share of those textbooks</span></li>
   </ul>
 </section>
 
@@ -29,7 +28,7 @@ hero: hero-home.jpg
     <img src="/assets/img/ow-2.jpg" alt="A student's hands reading a Braille textbook" width="1067" height="1600" loading="lazy">
     <div>
       <p class="eyebrow">What changed</p>
-      <blockquote class="pull"><p>Before our visit, these students were not learning mathematics. They had no Braille textbooks. Now they have books in five subjects, and they are learning maths.</p></blockquote>
+      <blockquote class="pull"><p>They had no Braille textbooks, so they were not learning maths. Now they have books in five subjects, and they are.</p></blockquote>
       <p>On 3 December 2026, the International Day of Persons with Disabilities, we handed the books to the JS1 and JS2 classes at a public school for the blind in Kwali, FCT.</p>
       <a class="text-link" href="/publications/2026-12-braille-handover">Read the report &rarr;</a>
     </div>
@@ -44,7 +43,7 @@ hero: hero-home.jpg
     </div>
     <div class="story-grid">
       <article class="story-tile">
-        <img src="/assets/img/prog-materials.jpg" alt="Students, staff and SOFI team members hold up the new Braille textbooks; children's faces blurred" width="1600" height="1200" loading="lazy">
+        {% include instagram.html url="https://www.instagram.com/reel/Dgh7Fm-qdJi/" title="Braille textbook handover, December 2026" %}
         <div>
           <p class="pub-meta"><span class="pub-type">December 2026</span></p>
           <h3>Braille textbooks for 22 blind students</h3>
@@ -53,15 +52,12 @@ hero: hero-home.jpg
         </div>
       </article>
       <article class="story-tile">
-        <div class="story-embed">
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DSpPogQCsl2/" data-instgrm-version="14">
-            <a href="https://www.instagram.com/p/DSpPogQCsl2/">Watch the Christmas breakfast video on Instagram</a>
-          </blockquote>
-        </div>
+        {% include instagram.html url="https://www.instagram.com/p/DSpPogQCsl2/" title="Christmas breakfast for children, December 2025" %}
         <div>
           <p class="pub-meta"><span class="pub-type">December 2025</span></p>
           <h3>A Christmas breakfast for more than 30 children</h3>
           <p>We partnered with <a href="https://www.instagram.com/jas.karotv/">@jas.karotv</a>, a local creator known for charitable work, to give the children a Christmas breakfast to celebrate together.</p>
+          <a class="text-link" href="/publications/2025-12-christmas-breakfast">Read the story &rarr;</a>
         </div>
       </article>
     </div>
@@ -113,13 +109,3 @@ hero: hero-home.jpg
 </section>
 
 {% include newsletter.html id="home" social=true %}
-
-<script async src="https://www.instagram.com/embed.js"></script>
-<script>
-  // Give the Instagram video frame a name for screen readers.
-  new MutationObserver(function () {
-    document.querySelectorAll('iframe.instagram-media:not([title])').forEach(function (f) {
-      f.title = 'Instagram video: Christmas breakfast for children, December 2025';
-    });
-  }).observe(document.body, { childList: true, subtree: true });
-</script>
