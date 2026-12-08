@@ -131,8 +131,8 @@ p { margin: 0 0 16px; }
 }
 
 /* Photo strip */
-.strip { display: grid; grid-template-columns: 1fr 1fr; }
-.strip img { width: 100%; height: 420px; object-fit: cover; }
+.strip { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 880px; margin: 0 auto; padding: 0 20px; }
+.strip img { width: 100%; height: 380px; object-fit: cover; }
 
 /* Donate band */
 .band { background: var(--teal); color: #fff; }
