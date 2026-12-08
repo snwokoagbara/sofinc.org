@@ -264,3 +264,50 @@ input, textarea { border-color: #767d84; }
 .story-card blockquote { margin: 0; }
 .story-card blockquote p { font-size: 24px; line-height: 1.4; color: var(--ink); font-weight: 600; margin: 0; }
 @media (max-width: 600px) { .story-card { padding: 24px; } .story-card blockquote p { font-size: 20px; } }
+
+/* ---- Modern pass (Dec 2026): bigger type, softer shapes, calmer header ---- */
+h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.08; }
+h2 { font-size: clamp(28px, 3.4vw, 40px); font-weight: 800; letter-spacing: -0.015em; line-height: 1.12; }
+h3 { letter-spacing: -0.01em; }
+.lead { font-size: 19px; line-height: 1.6; }
+
+/* Header: frosted white, hairline instead of a heavy shadow */
+.site-header {
+  background: rgba(255, 255, 255, .9);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  backdrop-filter: saturate(180%) blur(12px);
+  box-shadow: none; border-bottom: 1px solid var(--line);
+}
+.site-nav ul a { font-weight: 600; }
+
+/* Buttons: lift slightly on hover */
+.btn { transition: background-color .2s, color .2s, transform .2s, box-shadow .2s; }
+.btn:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0, 0, 0, .12); }
+
+/* Hero: headline sits lower-left over the photo, like a magazine cover */
+.hero:not(.plain) { place-items: end start; text-align: left; padding: 120px max(24px, calc((100vw - var(--max)) / 2)) 72px; }
+.hero:not(.plain)::before { background: linear-gradient(180deg, rgba(0, 0, 0, .15) 0%, rgba(0, 0, 0, .45) 45%, rgba(0, 0, 0, .78) 100%); }
+.hero:not(.plain) > div { max-width: 680px; }
+.hero.plain { padding: 88px 24px 64px; background: linear-gradient(135deg, var(--teal-dark), #00483f); }
+
+/* Rounded photos with a soft shadow */
+.split img, .card img, .row-media img, .masonry img, .strip img {
+  border-radius: 16px;
+}
+.split img, .card img, .row-media img { box-shadow: 0 12px 32px rgba(16, 24, 32, .12); }
+.masonry img { transition: transform .3s; }
+.masonry button:hover img { transform: scale(1.02); }
+
+/* Cards and boxes: rounder corners */
+.option, .monthly, .tiers li { border-radius: 16px; }
+.story-card { border-radius: 0 16px 16px 0; }
+
+/* Numbers band: brand colour instead of near-black */
+.stats { background: var(--teal-dark); }
+.stat-num { font-size: 44px; font-weight: 800; letter-spacing: -0.02em; }
+
+/* Gentle tint on alternate sections for rhythm */
+.section.story { background: transparent; }
+@media (max-width: 760px) {
+  .hero:not(.plain) { padding: 96px 20px 48px; min-height: 460px; }
+}
