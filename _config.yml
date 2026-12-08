@@ -26,6 +26,16 @@ nav:
   - { title: Support Us, url: /support-us }
   - { title: About Us, url: /about-us }
 
+# Reports and articles. Add one file per publication in _publications/ (see README).
+collections:
+  publications:
+    output: true
+    permalink: /publications/:name
+
+defaults:
+  - scope: { type: publications }
+    values: { layout: publication }
+
 exclude:
   - README.md
   - Gemfile

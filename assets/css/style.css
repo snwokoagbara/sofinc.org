@@ -311,3 +311,48 @@ h3 { letter-spacing: -0.01em; }
 @media (max-width: 760px) {
   .hero:not(.plain) { padding: 96px 20px 48px; min-height: 460px; }
 }
+
+/* ---- Home page (Dec 2026 rethink) ---- */
+.eyebrow-light { color: #fff; opacity: .9; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-outline-light { background: transparent; color: #fff; border: 2px solid #fff; }
+.btn-outline-light:hover { background: #fff; color: var(--ink); }
+.stats-4 { grid-template-columns: repeat(4, 1fr); }
+blockquote.pull { margin: 0 0 20px; padding: 0; }
+blockquote.pull p { font-size: clamp(22px, 2.4vw, 28px); line-height: 1.35; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; margin: 0; }
+.text-link { font-weight: 700; text-decoration: none; }
+.text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.section.tint { background: #f2f7f6; }
+.next-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 40px; }
+.next-card { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 32px rgba(16, 24, 32, .08); }
+.next-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.next-card > div { padding: 24px 28px 28px; }
+.next-card h3 { margin-bottom: 8px; }
+.split-team { grid-template-columns: 1.2fr 1fr; }
+.avatars { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.avatars li { display: grid; justify-items: center; gap: 8px; font-weight: 700; color: var(--ink); }
+.avatars img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; box-shadow: 0 8px 20px rgba(16, 24, 32, .12); }
+.follow-line { margin: 28px 0 8px; color: var(--muted); }
+@media (max-width: 900px) {
+  .stats-4 { grid-template-columns: 1fr 1fr; }
+  .next-grid, .split-team { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .avatars img { width: 96px; height: 96px; }
+}
+.next-card img { object-position: center 75%; }
+.newsletter .social, .newsletter ul { justify-content: center; }
+
+/* Publications */
+.pub-list { list-style: none; margin: 0; padding: 0; }
+.pub { padding: 28px 0; border-bottom: 1px solid var(--line); }
+.pub:first-child { padding-top: 0; }
+.pub-meta { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+.pub-type { display: inline-block; font-weight: 700; color: var(--teal); text-transform: uppercase; letter-spacing: .06em; font-size: 12px; margin-right: 8px; }
+.pub-title { font-size: 24px; margin-bottom: 8px; }
+.pub-title a { color: var(--ink); text-decoration: none; }
+.pub-title a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.pub-empty { text-align: center; padding: 24px 0; }
+.prose { font-size: 18px; line-height: 1.7; }
+.prose h2 { margin-top: 40px; font-size: 28px; }
+.prose img { border-radius: 16px; margin: 24px 0; }

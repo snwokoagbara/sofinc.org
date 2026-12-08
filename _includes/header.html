@@ -14,6 +14,7 @@
       {% if item.url != "/" and page.url contains item.url and item.title != "Contact" %}{% assign here = true %}{% endif %}
       <li><a href="{{ item.url }}"{% if here %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
       {% endfor %}
+      {% if site.publications.size > 0 %}<li><a href="/publications"{% if page.url contains "/publications" %} aria-current="page"{% endif %}>Publications</a></li>{% endif %}
     </ul>
     <a class="btn btn-ghost btn-sm" href="{{ site.gofundme }}">Donate</a>
   </nav>

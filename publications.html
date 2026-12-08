@@ -1,0 +1,37 @@
+---
+layout: default
+title: Publications
+description: Reports, research and articles from the Special Ones Foundation (SOFI).
+---
+<section class="hero plain">
+  <div>
+    <h1>Publications</h1>
+    <p>Reports, research and articles from our work with children with disabilities in Nigeria.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    {% assign pubs = site.publications | sort: "date" | reverse %}
+    {% if pubs.size > 0 %}
+    <ul class="pub-list">
+      {% for p in pubs %}
+      {% if p.file %}{% assign href = p.file | prepend: "/assets/pubs/" %}{% elsif p.link %}{% assign href = p.link %}{% else %}{% assign href = p.url %}{% endif %}
+      <li class="pub">
+        <p class="pub-meta"><span class="pub-type">{{ p.type | default: "Article" }}</span> <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%-d %B %Y" }}</time></p>
+        <h2 class="pub-title"><a href="{{ href }}">{{ p.title }}</a></h2>
+        {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+        <a class="text-link" href="{{ href }}">{% if p.file %}Download the PDF{% elsif p.link %}Read it{% else %}Read more{% endif %} <span class="sr-only">: {{ p.title }}</span>&rarr;</a>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <div class="pub-empty">
+      <h2>Our first report is on the way</h2>
+      <p>We will publish our reports, research and articles here, starting with the December 2026 Braille textbook handover. <a href="#nl-title-pubs">Get updates</a> to hear when it is out.</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+{% include newsletter.html id="pubs" %}
