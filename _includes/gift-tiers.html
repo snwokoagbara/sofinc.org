@@ -1,6 +1,6 @@
 <ul class="tiers">
-  <li><span class="tier-amt">$25</span><span>helps buy learning materials for one child</span></li>
-  <li><span class="tier-amt">$35</span><span>buys one Braille textbook</span></li>
-  <li><span class="tier-amt">$70</span><span>pays for one child's learning assessment</span></li>
-  <li><span class="tier-amt">$110</span><span>pays a special education teacher for one month</span></li>
+  {% assign tiers = "25|helps buy learning materials for one child,35|buys one Braille textbook,70|pays for one child's learning assessment,110|pays a special education teacher for one month" | split: "," %}
+  {% for t in tiers %}{% assign p = t | split: "|" %}
+  <li><a href="{{ site.paypal }}&amount={{ p[0] }}"><span class="tier-amt">${{ p[0] }}</span><span>{{ p[1] }}</span><span class="tier-go">Give with PayPal <span aria-hidden="true">→</span></span></a></li>
+  {% endfor %}
 </ul>
